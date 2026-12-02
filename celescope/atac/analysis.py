@@ -123,7 +123,12 @@ class Analysis(Step):
             subprocess.check_call(cmd, shell=True)
 
         utils.check_mkdir(self.out)
-        files = [self.cell_qc_metrics, self.filtered_peak_count, self.fragment_files]
+        files = [
+            self.cell_qc_metrics,
+            self.filtered_peak_count,
+            self.fragment_files,
+            self.df_umap_file,
+        ]
         for file in files:
             cmd = f"cp {file} {self.out}"
             subprocess.check_call(cmd, shell=True)

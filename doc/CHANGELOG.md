@@ -1,3 +1,6 @@
+## [2.0.2] - 2026-12-01
+ - atac: Add umap coordinate file in outs directory.
+
 ## [2.0.1] - 2026-11-25
  - atac: Add `--force_rna_barcode` to convert ATAC barcode to RNA barcode.
 

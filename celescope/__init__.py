@@ -1,6 +1,6 @@
 import os
 
-__VERSION__ = "2.0.1"
+__VERSION__ = "2.0.2"
 __version__ = __VERSION__
 
 ASSAY_LIST = ["atac", "spatac"]
